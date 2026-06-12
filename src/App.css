@@ -1,0 +1,359 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/*HEADER*/
+.header {
+  background-color: #1976d2;
+  color: white;
+  padding: 20px 30px;
+  width: 100%;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.header h2 {
+  font-size: 24px;
+  font-weight: bold;
+}
+/*LAYOUT GENERAL*/
+.container {
+  display: flex;
+  min-height: calc(100vh - 80px);
+}
+/*SIDEBAR*/
+.sidebar {
+  width: 240px;
+  background-color: white;
+  border-right: 1px solid #ddd;
+  padding: 25px 20px;
+}
+.sidebar ul {
+  list-style: none;
+}
+.sidebar li {
+  margin-bottom: 20px;
+}
+.sidebar a {
+  text-decoration: none;
+  color: #222;
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.sidebar a:hover {
+  color: #1976d2;
+}
+/*CONTENIDO*/
+.content {
+  flex: 1;
+  padding: 30px;
+}
+/*TITULOS*/
+h2 {
+  margin-bottom: 20px;
+  color: #222;
+}
+/*PRODUCTOS*/
+.products-container {
+  display: grid;
+  grid-template-columns:
+    repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 20px;
+}
+/*LINK PRODUCTO*/
+.product-link {
+  text-decoration: none;
+  color: black;
+}
+/*CARD PRODUCTO */
+.product-card {
+  width: 100%;
+  background-color: white;
+  border-radius: 12px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+  cursor: pointer;
+  min-height: 450px;
+}
+.product-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+/*IMAGEN PRODUCTO*/
+.product-image {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+/*TITULO PRODUCTO*/
+.product-card h3 {
+  margin-top: 15px;
+  font-size: 21px;
+  color: #222;
+  height: 60px;
+  overflow: hidden;
+}
+/*DESCRIPCION PRODUCTO*/
+.product-description {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+  height: 75px;
+  overflow: hidden;
+}
+/*PRECIO PRODUCTO*/
+.product-price {
+  margin-top: 18px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #1976d2;
+}
+/*DETALLE PRODUCTO*/
+.detalle-container {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+/*MINIATURAS*/
+.miniaturas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.miniatura {
+  width: 75px;
+  height: 75px;
+  object-fit: cover;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.miniatura:hover {
+  border: 2px solid #1976d2;
+}
+/*IMAGEN PRINCIPAL*/
+.imagen-principal-container {
+  width: 450px;
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+.imagen-principal {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+/*INFORMACION PRODUCTO*/
+.detalle-info {
+  max-width: 420px;
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+.detalle-info h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+.detalle-info h3 {
+  font-size: 36px;
+  color: #1976d2;
+  margin-bottom: 20px;
+}
+.detalle-info p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+  color: #444;
+}
+/*BOTON COMPRAR*/
+.btn-comprar {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #1976d2;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-comprar:hover {
+  background-color: #1259a7;
+}
+/*RESPONSIVE*/
+@media (max-width: 1100px) {
+  .detalle-container {
+    flex-direction: column;
+  }
+  .imagen-principal-container {
+    width: 100%;
+  }
+  .detalle-info {
+    max-width: 100%;
+  }
+}
+@media (max-width: 800px) {
+  .container {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+  }
+  .products-container {
+    justify-content: center;
+  }
+}
+@media (max-width: 600px) {
+  .product-card {
+    width: 100%;
+  }
+  .header h2 {
+    font-size: 18px;
+  }
+  .content {
+    padding: 15px;
+  }
+}
+/*PAGINA DETALLE*/
+.detalle-page {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+/* CARD DETALLE*/
+.detalle-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 30px;
+  display: flex;
+  gap: 35px;
+  align-items: flex-start;
+}
+/*ENVIO*/
+.envio {
+  color: green;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+/*ACERCA*/
+.acerca {
+  margin-top: 20px;
+}
+.acerca h4 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+.acerca p {
+  line-height: 1.7;
+  color: #555;
+}
+/*BOTON CARRITO*/
+.btn-carrito {
+  margin-top: 15px;
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #1976d2;
+  background-color: white;
+  color: #1976d2;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-carrito:hover {
+  background-color: #f1f7ff;
+}
+/*DESCRIPCION ABAJO*/
+.descripcion-box {
+  background-color: white;
+  border-radius: 12px;
+  padding: 30px;
+}
+.descripcion-box h2 {
+  margin-bottom: 20px;
+}
+.descripcion-box p {
+  line-height: 1.8;
+  color: #555;
+}
+/*USUARIOS*/
+.users-container {
+  display: grid;
+  grid-template-columns:
+    repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+/*USER CARD*/
+.user-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: white;
+  border-radius: 12px;
+  padding: 18px;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+.user-card:hover {
+  transform: scale(1.02);
+  box-shadow:
+    0 5px 15px rgba(0, 0, 0, 0.08);
+}
+/*AVATAR*/
+.user-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+/*USER INFO*/
+.user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.user-info h3 {
+  font-size: 18px;
+  color: #222;
+}
+.user-info p {
+  font-size: 14px;
+  color: #555;
+  word-break: break-word;
+}
+/*MENU LINKS*/
+.menu-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #444;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s;
+}
+.menu-link:hover {
+  color: #1976d2;
+}
+/*MENU ICON*/
+.menu-icon {
+  color: gray;
+  font-size: 18px;
+}
